@@ -76,10 +76,6 @@ The kit is not limited to the supplied examples: the shared I²C, UART, SD and U
 
 You can alternatively use **Code → Download ZIP** in GitHub to download the repository.
 
-## Where to Buy
-
-For availability, pricing and purchase inquiries, contact **[support@saturnvex.com](mailto:support@saturnvex.com)**.
-
 ## Notes
 
 - The PDFs describe specific test setups and expected results, not a blanket certification claim.
@@ -88,4 +84,4 @@ For availability, pricing and purchase inquiries, contact **[support@saturnvex.c
 - Start audio tests at a low volume and keep the speaker away from the microphones.
 
 ---
-© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com) · support@saturnvex.com
+© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com)
